@@ -14,7 +14,7 @@ const ROLIMONS_CACHE_TIME = 30 * 60 * 1000;
 const PLACE_CACHE_TIME = 24 * 60 * 60 * 1000;
 const METADATA_CACHE_TIME = 24 * 60 * 60 * 1000;
 
-const MAX_PLACES_TO_SCAN = 100;
+const MAX_PLACES_TO_SCAN = 2000;
 const CONCURRENCY = 8;
 
 function sleep(ms) {
